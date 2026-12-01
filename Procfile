@@ -1,0 +1,1 @@
+worker: python soft.py
